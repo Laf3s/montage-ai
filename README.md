@@ -1,4 +1,4 @@
-# Remotion video
+# montage-ai
 
 <p align="center">
   <a href="https://github.com/remotion-dev/logo">

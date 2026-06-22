@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { HelloWorld, myCompSchema } from "./HelloWorld";
 import { Logo, myCompSchema2 } from "./HelloWorld/Logo";
+import { COLOR_1, COLOR_2 } from "./HelloWorld/constants";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -22,8 +23,8 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           titleText: "Welcome to Remotion",
           titleColor: "#000000",
-          logoColor1: "#91EAE4",
-          logoColor2: "#86A8E7",
+          logoColor1: COLOR_2,
+          logoColor2: COLOR_1,
         }}
       />
 
@@ -37,8 +38,8 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         schema={myCompSchema2}
         defaultProps={{
-          logoColor1: "#91dAE2" as const,
-          logoColor2: "#86A8E7" as const,
+          logoColor1: COLOR_2 as const,
+          logoColor2: COLOR_1 as const,
         }}
       />
     </>
